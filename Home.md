@@ -37,4 +37,4 @@ Other problems?
 
 Create a new issue [here](https://github.com/dominiksalvet/asus-fan-control/issues/new/choose)
 
-**WE DO NOT ASSUME RESPONSIBILITY IF YOU DAMAGE YOUR SYSTEM WHILE TESTING NEW DEVICES AND/OR WITH WRONG TEMPERATURE SETTINGS, FOR THE FULL LICENCE LOOK [HERE](https://github.com/dominiksalvet/asus-fan-control/blob/master/license)**
+**DISCLAIMER: WE DO NOT ASSUME RESPONSIBILITY IF YOU DAMAGE YOUR SYSTEM WHILE TESTING NEW DEVICES AND/OR WITH WRONG TEMPERATURE SETTINGS, FOR THE FULL LICENCE LOOK [HERE](https://github.com/dominiksalvet/asus-fan-control/blob/master/license)**
