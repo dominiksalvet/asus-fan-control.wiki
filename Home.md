@@ -4,9 +4,9 @@ Welcome to the asus-fan-control wiki!
 
 Once you have installed the asus-fan-control program you have a few argument to run the command:
 
-* `sudo asus-fan-control get-temps` : this will show the temperature that are currently selected (those temperature may be different than the default ones if you run the `model-info` command).
+* `sudo asus-fan-control get-temps` : this will show the temperature that are currently selected (those temperature may be different than the default ones, you can get them using `model-info`, if you run the `set-temps` command).
 
-* `sudo asus-fan-control set-temps` : this allow you to set your own temperature (use with caution: if you put temperature to high you may damage your system), arguments: `default` use the default temperature (see `get-temps`), custom temperature ex : `55 60 62 65 68 72 76 80`.
+* `sudo asus-fan-control set-temps` : this allow you to set your own temperature (use with caution: if you put temperature to high you may damage your system), arguments: `default` use the default temperature (see `model-info`), custom temperature ex : `55 60 62 65 68 72 76 80`.
 
 * `sudo asus-fan-control model-info` : this will show: the model of the ASUS laptop, the fan address, the default temperature, if that model is tested or not.
 
