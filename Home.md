@@ -1,4 +1,4 @@
-Welcome to the asus-fan-control wiki!
+Welcome to the community-driven asus-fan-control wiki!
 
 **Full Usage**
 
