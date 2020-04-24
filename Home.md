@@ -26,6 +26,14 @@ The temperature won't go down:
 
 * Clear the laptop fan: it might seems stupid, in my case just cleaning the fan allow the temperature to be 20°C less (from 94 with thermal throttling, to 70 under full load)
 
+If you don't know whether asus-fan-control works on your device:
+
+* Try different setups of temperatures, e.g., `sudo asus-fan-control set-temps 30 35 40 45 50 55 60 65` and then `sudo asus-fan-control set-temps 60 65 70 75 80 85 90 95`. You definitely should hear the difference.
+
+If you want to have an idea if asus-fan-control will work on your device:
+
+* Take a look at [afc-scout](https://github.com/dominiksalvet/afc-scout), asus-fan-control ACPI scout. Compared to asus-fan-control, it only reads ACPI values. Try `sudo afc-scout 1334 1343`.
+
 Other problems?
 
 Create a new issue [here](https://github.com/dominiksalvet/asus-fan-control/issues/new/choose)
