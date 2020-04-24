@@ -32,7 +32,7 @@ If you don't know whether asus-fan-control works on your device:
 
 If you want to have an idea if asus-fan-control will work on your device:
 
-* Take a look at [afc-scout](https://github.com/dominiksalvet/afc-scout), asus-fan-control ACPI scout. Compared to asus-fan-control, it only reads ACPI values. Try `sudo afc-scout 1334 1343`.
+* Take a look at [afc-scout](https://github.com/dominiksalvet/afc-scout), asus-fan-control ACPI scout. Compared to asus-fan-control, it only reads ACPI values. Try to start with `sudo afc-scout 1334 1343`.
 
 Other problems?
 
