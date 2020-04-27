@@ -14,6 +14,10 @@ Once you have installed the asus-fan-control program you have a few argument to 
 
 * `asus-fan-control help` : show a help screen.
 
+**Correlated project**
+* Now there is a GUI if you don't want to use the terminal: the [afc-gui](https://github.com/Greifent/afc-gui)
+* There is also [afc-scout](https://github.com/dominiksalvet/afc-scout) to see the ACPI values
+
 **Troubleshooting**
 
 If you see that the fan won't go faster:
