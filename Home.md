@@ -8,7 +8,7 @@ Once you have installed the asus-fan-control program you have a few argument to 
 
 * `sudo asus-fan-control set-temps` : this allow you to set your own temperature (use with caution: if you put temperature to high you may damage your system), arguments: `default` use the default temperature (see `model-info`), custom temperature ex : `55 60 62 65 68 72 76 80`. Note that you don't need to reboot, the new temperature will be active as soon as you run the command.
 
-* `sudo asus-fan-control model-info` : this will show: the model of the ASUS laptop, the fan address, the default temperature, if that model is tested or not.
+* `sudo asus-fan-control model-info` : this will show: the model of the ASUS laptop, the fan addresses, the default temperature, if that model is tested or not.
 
 * `asus-fan-control about` : if you run this program it will print: the version currently installed, a short description of what the program does, the copyright, and the link to the GitHub project page.
 
@@ -36,7 +36,7 @@ If you don't know whether asus-fan-control works on your device:
 
 If you want to have an idea if asus-fan-control will work on your device:
 
-* Take a look at [afc-scout](https://github.com/dominiksalvet/afc-scout), asus-fan-control ACPI scout. Compared to asus-fan-control, it only reads ACPI values. Try to start with `sudo afc-scout 1334 1343`.
+* Take a look at [afc-scout](https://github.com/dominiksalvet/afc-scout), asus-fan-control ACPI scout. Compared to asus-fan-control, it only reads ACPI values. Try to start with `sudo afc-scout` only. It will print the values of predefined interesting ACPI fan addresses.
 
 Other problems?
 
