@@ -1,6 +1,6 @@
 Welcome to the community-driven asus-fan-control wiki!
 
-**Full Usage**
+# Full Usage
 
 Once you have installed the asus-fan-control program you have a few argument to run the command:
 
@@ -14,11 +14,11 @@ Once you have installed the asus-fan-control program you have a few argument to 
 
 * `asus-fan-control help` : show a help screen.
 
-**Correlated project**
+# Correlated project
 * Now there is a GUI if you don't want to use the terminal: the [afc-gui](https://github.com/Greifent/afc-gui)
 * There is also [afc-scout](https://github.com/dominiksalvet/afc-scout) to see the ACPI values
 
-**Troubleshooting**
+# Troubleshooting
 
 If you see that the fan won't go faster:
 
